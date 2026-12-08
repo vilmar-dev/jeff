@@ -1,0 +1,616 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Computer Science journey of Jeff O. Gutierrez, from first year to OJT.">
+    <title>Jeff O. Gutierrez | My CS Journey</title>
+
+    <!-- Link the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Load Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+    <header class="header" id="home">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Jeff<span>.</span></a>
+
+            <!-- Mobile navigation menu button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#journey">My Journey</a>
+                <a href="#ojt">OJT</a>
+                <a href="#reflection">Reflection</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <!-- Light and dark mode button -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+                <span id="themeIcon">☾</span>
+            </button>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content reveal">
+                    <p class="eyebrow">MY STUDENT STORY</p>
+
+                    <h1>
+                        Every line of code
+                        <span>tells a story.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Hello! I'm Jeff O. Gutierrez, a Computer Science student
+                        at AISAT College Dasmariñas. This is my journey through
+                        college, from my first year of learning to my OJT
+                        experiences and the lessons that helped me grow.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#journey" class="btn btn-primary">Explore My Journey</a>
+                        <a href="#about" class="btn btn-outline">About Me</a>
+                    </div>
+
+                    <div class="hero-details">
+                        <div>
+                            <strong>4 Years</strong>
+                            <span>College Journey</span>
+                        </div>
+                        <div>
+                            <strong>OJT</strong>
+                            <span>Real-World Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HERO IMAGE PLACEHOLDER
+                     Replace the empty src with your own image path.
+                     Example: src="images/my-photo.jpg"
+                -->
+            <!--     <div class="hero-image reveal">
+                    <div class="image-frame hero-frame">
+                        <img src="img/jef2.jpg alt="Jeff's profile or student journey photo">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">＋</span>
+                            <p>Add your profile photo here</p>
+                            <small>Replace the empty image src in index.html</small>
+                        </div>
+                    </div>
+                    <div class="floating-note">Learning • Growing • Creating</div>
+                </div> -->
+
+            </div>
+        </section>
+
+
+        <!-- ================= INTRODUCTION ================= -->
+        <section class="intro-section">
+            <div class="container intro-content reveal">
+                <p class="eyebrow">THE BEGINNING</p>
+                <h2>A journey built with curiosity, challenges, and determination.</h2>
+                <p>
+                    Being a Computer Science student is more than learning
+                    programming languages. It is about solving problems,
+                    discovering new ideas, making mistakes, and learning
+                    something new every day. Every school year became another
+                    step toward understanding the world of technology.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ================= COLLEGE JOURNEY ================= -->
+        <section class="journey-section section" id="journey">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">MY COLLEGE YEARS</p>
+                    <h2>The Journey So Far</h2>
+                    <p>
+                        Every year brought new lessons, experiences, and
+                        opportunities to improve myself.
+                    </p>
+                </div>
+
+                <!-- Search and filter controls -->
+                <div class="journey-tools reveal">
+                    <input
+                        type="search"
+                        id="journeySearch"
+                        placeholder="Search my journey..."
+                        aria-label="Search journey posts"
+                    >
+
+                    <select id="yearFilter" aria-label="Filter posts by year">
+                        <option value="all">All Years</option>
+                        <option value="first">First Year</option>
+                        <option value="second">Second Year</option>
+                        <option value="third">Third Year</option>
+                        <option value="fourth">Fourth Year</option>
+                    </select>
+                </div>
+
+                <div class="journey-grid" id="journeyGrid">
+
+                    <!-- FIRST YEAR POST -->
+                    <article class="journey-card reveal" data-year="first">
+                        <div class="card-top">
+                            <span class="year-label">FIRST YEAR</span>
+                            <span class="year-number">01</span>
+                        </div>
+
+                        <h3>Starting a New Chapter</h3>
+
+                        <p>
+                            My first year as a Computer Science student was
+                            the beginning of a new chapter. I was introduced
+                            to college life, computer fundamentals, and the
+                            basics of programming. At first, everything felt
+                            new and challenging, but my curiosity encouraged
+                            me to keep learning.
+                        </p>
+
+                        <p>
+                            I learned that programming requires patience,
+                            practice, and logical thinking. There were times
+                            when I struggled to understand lessons, but every
+                            small achievement motivated me to continue.
+                        </p>
+
+                        <div class="card-tags">
+                            <span>New Beginnings</span>
+                            <span>Programming Basics</span>
+                            <span>Learning</span>
+                        </div>
+                    </article>
+
+
+                    <!-- SECOND YEAR POST -->
+                    <article class="journey-card reveal" data-year="second">
+                        <div class="card-top">
+                            <span class="year-label">SECOND YEAR</span>
+                            <span class="year-number">02</span>
+                        </div>
+
+                        <h3>Building My Foundation</h3>
+
+                        <p>
+                            During my second year, I became more familiar
+                            with programming concepts and problem-solving.
+                            The activities and projects challenged me to
+                            think more carefully and understand how
+                            different parts of a program work together.
+                        </p>
+
+                        <p>
+                            I also realized the importance of managing my
+                            time and being responsible for my schoolwork.
+                            Working on activities helped me become more
+                            confident and independent as a student.
+                        </p>
+
+                        <div class="card-tags">
+                            <span>Problem Solving</span>
+                            <span>Projects</span>
+                            <span>Consistency</span>
+                        </div>
+                    </article>
+
+
+                    <!-- THIRD YEAR POST -->
+                    <article class="journey-card reveal" data-year="third">
+                        <div class="card-top">
+                            <span class="year-label">THIRD YEAR</span>
+                            <span class="year-number">03</span>
+                        </div>
+
+                        <h3>Facing Bigger Challenges</h3>
+
+                        <p>
+                            My third year became a time for deeper learning
+                            and more challenging activities. I started
+                            understanding how the concepts I learned could
+                            be applied to practical projects and real
+                            situations.
+                        </p>
+
+                        <p>
+                            There were deadlines, difficult tasks, and
+                            moments when I had to learn from my mistakes.
+                            These experiences taught me to be more
+                            resourceful, patient, and open to improvement.
+                        </p>
+
+                        <div class="card-tags">
+                            <span>Advanced Learning</span>
+                            <span>Teamwork</span>
+                            <span>Growth</span>
+                        </div>
+                    </article>
+
+
+                    <!-- FOURTH YEAR POST -->
+                    <article class="journey-card reveal" data-year="fourth">
+                        <div class="card-top">
+                            <span class="year-label">FOURTH YEAR</span>
+                            <span class="year-number">04</span>
+                        </div>
+
+                        <h3>Preparing for the Future</h3>
+
+                        <p>
+                            My fourth year represents an important stage
+                            in my academic journey. It is a time to apply
+                            the knowledge and skills I have developed
+                            throughout college while preparing for the
+                            responsibilities of professional life.
+                        </p>
+
+                        <p>
+                            Looking back, I can see how much I have learned.
+                            I know there is still more to discover, but I
+                            am ready to face new challenges and continue
+                            improving as a future professional.
+                        </p>
+
+                        <div class="card-tags">
+                            <span>Preparation</span>
+                            <span>Career Goals</span>
+                            <span>Future</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Message shown when search has no results -->
+                <p class="no-results" id="noResults" hidden>
+                    No matching posts found. Try another keyword or year.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= OJT SECTION ================= -->
+        <section class="ojt-section section" id="ojt">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">ON-THE-JOB TRAINING</p>
+                    <h2>Learning Beyond the Classroom</h2>
+                    <p>
+                        OJT is an opportunity to experience a professional
+                        environment, apply what I have learned, and develop
+                        skills that can help me in my future career.
+                    </p>
+                </div>
+
+                <div class="ojt-grid">
+
+                    <!-- OJT POST 1 -->
+                    <article class="ojt-card reveal">
+                        <div class="ojt-icon">01</div>
+                        <p class="ojt-label">OJT EXPERIENCE 01</p>
+                        <h3>My First Days</h3>
+                        <p>
+                            My first days of OJT were about adjusting to a
+                            new environment and understanding workplace
+                            expectations. I learned the importance of
+                            punctuality, communication, and being willing
+                            to ask questions when I needed guidance.
+                        </p>
+                    </article>
+
+                    <!-- OJT POST 2 -->
+                    <article class="ojt-card reveal">
+                        <div class="ojt-icon">02</div>
+                        <p class="ojt-label">OJT EXPERIENCE 02</p>
+                        <h3>Applying What I Learned</h3>
+                        <p>
+                            As I became more familiar with my tasks, I had
+                            opportunities to apply my knowledge and improve
+                            my skills. Each assignment helped me understand
+                            how classroom lessons can connect to actual
+                            workplace responsibilities.
+                        </p>
+                    </article>
+
+                    <!-- OJT POST 3 -->
+                    <article class="ojt-card reveal">
+                        <div class="ojt-icon">03</div>
+                        <p class="ojt-label">OJT EXPERIENCE 03</p>
+                        <h3>Lessons and Growth</h3>
+                        <p>
+                            My OJT experience taught me to be responsible,
+                            adaptable, and professional. I learned that
+                            teamwork, patience, and a positive attitude
+                            are important in completing tasks and dealing
+                            with challenges.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="content-note">
+                    Note: Update these OJT stories with your actual company,
+                    assigned tasks, dates, and experiences.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= GALLERY SECTION ================= -->
+        <section class="gallery-section section" id="gallery">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="eyebrow">MEMORIES AND MOMENTS</p>
+                    <h2>A Glimpse of My Journey</h2>
+                    <p>
+                        A collection of moments from my student life.
+                        Add your own school activities, projects, and OJT photos.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <!-- IMAGE PLACEHOLDER 1 -->
+                    <div class="gallery-item reveal">
+                        <img src="img/jef1.jpg" alt="College memory photo 1">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">＋</span>
+                            <p>Add your first photo</p>
+                        </div>
+                    </div>
+
+                    <!-- IMAGE PLACEHOLDER 2 -->
+                    <div class="gallery-item reveal">
+                        <img src="img/jef3.jpg" alt="College memory photo 2">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">＋</span>
+                            <p>Add your second photo</p>
+                        </div>
+                    </div>
+
+                    <!-- IMAGE PLACEHOLDER 3 -->
+                    <div class="gallery-item reveal">
+                        <img src="img/jef2.jpg" alt="College memory photo 3">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">＋</span>
+                            <p>Add your third photo</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="content-note">
+                    To add a photo, put its file path inside the empty src.
+                    Example: src="images/school-event.jpg"
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= REFLECTION SECTION ================= -->
+        <section class="reflection-section section" id="reflection">
+            <div class="container reflection-content reveal">
+
+                <p class="eyebrow">LOOKING BACK, MOVING FORWARD</p>
+
+                <h2>My Final Reflection</h2>
+
+                <p>
+                    My journey as a Computer Science student has taught me
+                    that learning is a continuous process. From my first
+                    experience with programming to more challenging
+                    activities and OJT, every stage has helped me grow
+                    academically and personally.
+                </p>
+
+                <p>
+                    I experienced difficulties, made mistakes, and faced
+                    moments when I doubted my abilities. However, those
+                    moments also taught me to be patient, persistent, and
+                    determined. I learned that success does not happen
+                    overnight; it comes from consistent effort and the
+                    willingness to improve.
+                </p>
+
+                <p>
+                    As I move forward, I want to continue developing my
+                    technical skills, gaining experience, and exploring
+                    opportunities in the technology field. My journey
+                    does not end with college. It is only the beginning
+                    of another chapter.
+                </p>
+
+                <div class="reflection-signature">
+                    <span>Thank you for being part of my journey.</span>
+                    <strong>— Jeff O. Gutierrez</strong>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ME SECTION ================= -->
+        <section class="about-section section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-content reveal">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About Me</h2>
+
+                    <p>
+                        Hi! I'm <strong>Jeff O. Gutierrez</strong>, a
+                        Computer Science student from AISAT College
+                        Dasmariñas. I live in Biluso, Silang, Cavite.
+                    </p>
+
+                    <p>
+                        I created this website to share my academic
+                        journey, the experiences that shaped me, and
+                        the lessons I gained throughout my years as
+                        a student. I believe that every challenge is
+                        an opportunity to learn something new.
+                    </p>
+
+                    <p>
+                        My goal is to keep learning, improve my skills,
+                        and prepare myself for future opportunities
+                        in the technology industry.
+                    </p>
+                </div>
+
+                <div class="about-details reveal">
+                    <div class="detail-item">
+                        <span>Full Name</span>
+                        <strong>Jeff O. Gutierrez</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>School</span>
+                        <strong>AISAT College Dasmariñas</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Course</span>
+                        <strong>Bachelor of Science in Computer Science</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Address</span>
+                        <strong>Biluso, Silang, Cavite</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Email</span>
+                        <strong>contact.jeffgutierrez@gmail.com</strong>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+        <section class="contact-section section" id="contact">
+            <div class="container contact-grid">
+
+                <div class="contact-content reveal">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Get in Touch</h2>
+
+                    <p>
+                        Thank you for taking the time to read my story.
+                        If you would like to connect or learn more about
+                        my journey, feel free to send me a message.
+                    </p>
+
+                    <a class="contact-email" href="mailto:contact.jeffgutierrez@gmail.com">
+                        contact.jeffgutierrez@gmail.com
+                    </a>
+
+                    <p class="contact-location">
+                        Biluso, Silang, Cavite
+                    </p>
+                </div>
+
+                <!-- This form opens the visitor's email application.
+                     It does not send messages to a database. -->
+                <form class="contact-form reveal" id="contactForm">
+
+                    <label for="visitorName">Your Name</label>
+                    <input
+                        type="text"
+                        id="visitorName"
+                        name="visitorName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="visitorEmail">Your Email</label>
+                    <input
+                        type="email"
+                        id="visitorEmail"
+                        name="visitorEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <label for="visitorMessage">Your Message</label>
+                    <textarea
+                        id="visitorMessage"
+                        name="visitorMessage"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+
+                    <p class="form-note" id="formNote">
+                        Your email application will open with your message prepared.
+                    </p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">Jeff<span>.</span></a>
+
+            <p>
+                Designed and created by Jeff O. Gutierrez
+            </p>
+
+            <p>
+                © <span id="currentYear"></span> My CS Journey. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- Link the external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
